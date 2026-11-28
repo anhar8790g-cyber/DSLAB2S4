@@ -24,6 +24,7 @@ public E getFirst(){
     return head.getData();
 }
 
+
 public E removeFirst(){
     if(isEmpty()) return null;
     E delete=head.getData();
