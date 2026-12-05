@@ -56,7 +56,6 @@ public int binarySearch(int []a, int svalue,int findex, int lindex){
             lindex = mid - 1;  // 3
     }
 
-
     return -1;
     }
 
